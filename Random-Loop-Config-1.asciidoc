@@ -1,4 +1,4 @@
-`########################################################
+########################################################
 ###       Random Loop Trade strategy config          ###
 ########################################################
 
@@ -42,4 +42,3 @@ time_delay: 2
 
 # For more detailed information, see:
 # https://docs.hummingbot.io/strategies/simple-trade/#configuration-parameters
-`
